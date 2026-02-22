@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Recordings (large video/audio output files)
+recordings/
+recordings_v2/
+back_front_separate/recordings/
+*.avi
+*.mp4
+*.mkv
+
+# ML Models (large binary files)
+*.pt
+*.onnx
+*.engine
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
